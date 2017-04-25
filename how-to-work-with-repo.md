@@ -12,5 +12,7 @@ git fetch origin          # get changes from github
 git merge origin/master   # merge those changes into the current branch (andrew)
 ```
 
-## Push personal branch to github and submit pull request
+## Push personal branch to github
+
+## Submit pull request
 
