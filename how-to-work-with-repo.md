@@ -21,4 +21,4 @@ git push origin <branch>  # upload the branch to the project
 ```
 ## Submit pull request
 
-1. go to the pull request page and push the green new pull request button
+1. [go to the pull request page and push the green new pull request button](https://github.com/Lowcrum/tagmf/pulls)
