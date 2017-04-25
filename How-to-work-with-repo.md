@@ -31,5 +31,6 @@ git push origin <branch>  # upload the branch to the project
 
 1. Pretty straight forward, [go to the pull request tab](https://github.com/Lowcrum/tagmf/pulls)
 2. Click the pull request to merge.
-3. Click merge pull request until the change it merged
+3. Click merge pull request 
+4. Leave a commit if you wish and click confrim merge
 4. DELETE THE OLD BRANCH
