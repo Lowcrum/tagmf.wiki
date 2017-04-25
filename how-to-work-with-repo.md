@@ -19,9 +19,17 @@ git add <file>            # verify the files you wish to add
 git commit -m '<message>' # add the file changes to the branch
 git push origin <branch>  # upload the branch to the project
 ```
+
 ## Submit pull request to master branch
 
 1. [Go to the pull request page and push the green new pull request button](https://github.com/Lowcrum/tagmf/pulls)
 2. Set base to master and compare to the branch you want to merge
 3. Click big green create pull request button and leave a comment if you want
 4. Click the second big green create pull request button.
+
+## Merger Pull request
+
+1. Pretty straight forward, [go to the pull request tab](https://github.com/Lowcrum/tagmf/pulls)
+2. Click the pull request to merge.
+3. Click merge pull request until the change it merged
+4. DELETE THE OLD BRANCH
