@@ -13,6 +13,11 @@ git merge origin/master   # merge those changes into the current branch (andrew)
 ```
 
 ## Push personal branch to github
-
+```
+git status                # check the branch your on and the files to be included
+git add <file>            # verify the files you wish to add
+git commit -m '<message>' # add the file changes to the branch
+git push origin <branch>  # upload the branch to the project
+```
 ## Submit pull request
 
