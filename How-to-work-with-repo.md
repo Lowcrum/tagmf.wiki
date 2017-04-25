@@ -27,7 +27,7 @@ git push origin <branch>  # upload the branch to the project
 3. Click big green create pull request button and leave a comment if you want
 4. Click the second big green create pull request button.
 
-## Merger Pull request
+## Merge Pull request
 
 1. Pretty straight forward, [go to the pull request tab](https://github.com/Lowcrum/tagmf/pulls)
 2. Click the pull request to merge.
